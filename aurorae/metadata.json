@@ -16,7 +16,7 @@
         "Description" : "WhiteSur window decorations",
         "Id": "WhiteSur",
         "License": "GPL v3",
-        "Version": "1.0",
+        "Version": "1.1",
         "X-KDE-PluginInfo-blur": false,
         "X-KPackage-Dependencies": [
         ]
