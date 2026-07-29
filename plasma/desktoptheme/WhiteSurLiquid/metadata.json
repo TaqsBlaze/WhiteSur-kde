@@ -2,20 +2,18 @@
     "KPlugin": {
         "Authors": [
             {
-                "Email": "vinceliuice@hotmail.com",
-                "Name": "Vince Liuice"
+                "Email": "tanaka@openproject.co.zw",
+                "Name": "TaqsBlaze"
             }
         ],
         "Category": "Plasma 6.0 theme",
-        "Description": "WhiteSur by Vince Liuice",
-        "Description[zh_CN]": "WhiteSur 苹果主题，由 Vince Liuice (视觉设计师) 设计制作",
+        "Description": "WhiteSur Liquid by TaqsBlaze",
         "EnabledByDefault": true,
         "Id": "WhiteSur",
         "License": "GPL-3.0",
-        "Name": "WhiteSur",
-        "Name[zh_CN]": "WhiteSur 苹果",
+        "Name": "WhiteSur Liquid",
         "Version": "6.2.0",
-        "Website": "https://github.com/vinceliuice"
+        "Website": "https://github.com/TaqsBlaze"
     },
     "X-Plasma-API": "5.0"
 }
