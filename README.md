@@ -1,7 +1,7 @@
 <img src="https://github.com/vinceliuice/Sierra-gtk-theme/blob/imgs/logo.png" alt="Logo" align="right" /> WhiteSur KDE Theme
 ======
 
-WhiteSur kde is a MacOS big sur like theme for KDE Plasma desktop.
+WhiteSur is a macOS-inspired theme for KDE Plasma. The **WhiteSur Liquid** variants add frosted glass panels, popovers, controls and window decorations in light and dark modes.
 
 In this repository you'll find:
 
@@ -18,16 +18,26 @@ In this repository you'll find:
 ./install.sh
 ```
 
+To install only the glass variants:
+
+```sh
+./install.sh --liquid
+```
+
+Choose **WhiteSur Liquid** or **WhiteSur Liquid Dark** in System Settings → Colors & Themes → Global Theme. In Kvantum Manager, select **WhiteSurLiquid** or **WhiteSurLiquidDark**, then reopen Qt applications. Enable **Blur** in Desktop Effects. For floating glass panels, choose a floating panel with a translucent background in Plasma's panel settings.
+
+The installer copies the theme files; it does not switch your running desktop or select your Kvantum theme. [Glass design, compatibility and development notes](docs/GLASS.md).
+
 install sharp aurorae windows manager theme:
 
 ```sh
-./install.sh --sharp
+./install.sh --window sharp
 ```
 
 install opaque theme version:
 
 ```sh
-./install.sh --opaque
+./install.sh --window opaque
 ```
 
 ## Recommendations
@@ -52,8 +62,11 @@ GNU GPL v3
 
 ## preview
 
+Liquid light and dark (Qt-rendered assets with simulated backdrop blur):
+
+![Liquid light and dark](preview-liquid.png)
+
+Original WhiteSur:
+
 ![light](preview.png)
 ![dark](preview-dark.png)
-
-
-- WhiteSurLiquid: A variant with glass‑like translucency inspired by macOS Liquid Glass (2026).

@@ -237,12 +237,12 @@
         <path
            transform="translate(-121,89.063)"
            d="m 453,86 c -6.648,0 -12,5.352 -12,12 v 18 h 29 V 86 Z"
-           fill="#f5f5f5"
+           fill="#f4f6fb" fill-opacity="0.86"
            id="path44" />
         <path
            transform="translate(-121,89.063)"
            d="m 453,86 c -6.648,0 -12,5.352 -12,12 v 1 c 0,-6.648 5.352,-12 12,-12 h 17 v -1 z"
-           fill="#ffffff"
+           fill="#f4f6fb" fill-opacity="0.86"
            opacity="0.08"
            id="path46" />
       </g>
@@ -272,7 +272,7 @@
     <path
        transform="translate(-255.12,76)"
        d="m 576,121 v 86 h 29 v -86 z"
-       fill="#ffffff"
+       fill="#f4f6fb" fill-opacity="0.86"
        id="path59" />
   </g>
   <g
@@ -291,15 +291,15 @@
        id="path64" />
     <path
        d="M 470,277 H 325 v 12 h 145 z"
-       fill="#f5f5f5"
+       fill="#f4f6fb" fill-opacity="0.86"
        opacity="0.75"
        id="path66" />
   </g>
   <path
      id="decoration-center"
      d="M 175,161 V 333 H 465 V 161 Z"
-     fill="#ffffff"
-     style="stroke-width:2" />
+
+     style="stroke-width:2;fill:#f4f6fb;opacity:1;fill-opacity:0" />
   <g
      id="decoration-top"
      transform="matrix(2,0,0,2,-475,-251)">
@@ -318,11 +318,11 @@
        id="path72" />
     <path
        d="m 325,176 v 30 h 145 v -30 z"
-       fill="#ffffff"
+       fill="#f4f6fb" fill-opacity="0.86"
        id="path74" />
     <path
        d="m 325,176 v 1 h 145 v -1 z"
-       fill="#ffffff"
+       fill="#f4f6fb" fill-opacity="0.86"
        opacity="0.1"
        id="path76" />
   </g>
@@ -344,7 +344,7 @@
     <path
        transform="translate(-255.12,76)"
        d="m 576,121 v 86 h 29 v -86 z"
-       fill="#ffffff"
+       fill="#f4f6fb" fill-opacity="0.86"
        id="path83" />
   </g>
   <g
@@ -363,15 +363,15 @@
        id="path88" />
     <path
        d="M 470,276.92 H 325 v 12 h 145 z"
-       fill="#f5f5f5"
+       fill="#f4f6fb" fill-opacity="0.86"
        opacity="0.75"
        id="path90" />
   </g>
   <path
      id="decoration-inactive-center"
      d="m 905,161 v 172 h 290 V 161 Z"
-     fill="#f5f5f5"
-     style="stroke-width:2" />
+
+     style="stroke-width:2;fill:#f4f6fb;opacity:1;fill-opacity:0" />
   <g
      id="decoration-inactive-top"
      transform="matrix(2,0,0,2,255,-251)">
@@ -390,11 +390,11 @@
        id="path96" />
     <path
        d="m 325,176 v 30 h 145 v -30 z"
-       fill="#f5f5f5"
+       fill="#f4f6fb" fill-opacity="0.86"
        id="path98" />
     <path
        d="m 325,176 v 1 h 145 v -1 z"
-       fill="#ffffff"
+       fill="#f4f6fb" fill-opacity="0.86"
        opacity="0.08"
        id="path100" />
   </g>
@@ -414,7 +414,7 @@
        id="path105" />
     <path
        d="m 320.88,197.02 v 86 h 29 v -86 z"
-       fill="#f5f5f5"
+       fill="#f4f6fb" fill-opacity="0.86"
        id="path107" />
   </g>
   <g
@@ -423,7 +423,7 @@
     <path
        transform="translate(385,94)"
        d="m 81,196 c 0,6.648 5.352,12 12,12 h 17 v -12 z"
-       fill="#f5f5f5"
+       fill="#f4f6fb" fill-opacity="0.86"
        opacity="0.75"
        id="path110" />
     <g
@@ -450,7 +450,7 @@
     <path
        transform="translate(0,90)"
        d="m 441,196 c 0,6.648 5.352,12 12,12 h 17 v -12 z"
-       fill="#f5f5f5"
+       fill="#f4f6fb" fill-opacity="0.86"
        opacity="0.75"
        id="path119" />
     <g
@@ -551,7 +551,7 @@
        id="g144">
       <g
          transform="matrix(-1,0,0,1,524,26)"
-         fill="#ffffff"
+         fill="#f4f6fb" fill-opacity="0.86"
          id="g142">
         <path
            transform="translate(239,89.062)"
@@ -587,7 +587,7 @@
        id="path151" />
     <path
        d="m 320.88,197.02 v 86 h 29 v -86 z"
-       fill="#f5f5f5"
+       fill="#f4f6fb" fill-opacity="0.86"
        id="path153" />
   </g>
   <use
@@ -616,85 +616,85 @@
      xlink:href="#decoration-inactive-bottomleft" />
   <g
      id="mask-topleft"
-     transform="matrix(2,0,0,2,1033,-301.12)">
+     transform="matrix(2,0,0,2,1033,-301.12)" fill="#000000" fill-opacity="1">
     <path
        transform="translate(-140,115.06)"
        d="m 400,65 v 51 h 41 V 98 c 0,-6.648 5.352,-12 12,-12 h 17 V 65 Z"
-       fill="none"
-       id="path160" />
+
+       id="path160"  fill="#000000" fill-opacity="1"/>
     <path
        d="m 313,201.06 c -6.648,0 -12,5.352 -12,12 v 18 h 29 v -30 z"
-       id="path162" />
+       id="path162"  fill="#000000" fill-opacity="1"/>
   </g>
   <g
      id="mask-bottom"
-     transform="matrix(2,0,0,2,1043,-220.84)">
+     transform="matrix(2,0,0,2,1043,-220.84)" fill="#000000" fill-opacity="1">
     <path
        d="m 325,288.92 v 67 h 145 v -67 z"
-       fill="none"
-       id="path165" />
+
+       id="path165"  fill="#000000" fill-opacity="1"/>
     <path
        d="M 470,276.92 H 325 v 12 h 145 z"
-       id="path167" />
+       id="path167"  fill="#000000" fill-opacity="1"/>
   </g>
   <g
      id="mask-center"
-     transform="matrix(2,0,0,2,-35.48,-239)">
+     transform="matrix(2,0,0,2,-35.48,-239)" fill="#000000" fill-opacity="1">
     <path
        d="m 864.24,200 v 86 h 145 v -86 z"
-       id="path170" />
+       id="path170"  fill="#000000" fill-opacity="1"/>
   </g>
   <g
      id="mask-top"
-     transform="matrix(2,0,0,2,1043,-251)">
+     transform="matrix(2,0,0,2,1043,-251)" fill="#000000" fill-opacity="1">
     <path
        transform="translate(-200,135)"
        d="M 525,20 V 41 H 670 V 20 Z"
-       fill="none"
-       id="path173" />
+
+       id="path173"  fill="#000000" fill-opacity="1"/>
     <path
        d="m 325,176 v 30 h 145 v -30 z"
-       id="path175" />
+       id="path175"  fill="#000000" fill-opacity="1"/>
   </g>
   <g
      id="mask-left"
-     transform="matrix(2,0,0,2,993.24,-233.04)">
+     transform="matrix(2,0,0,2,993.24,-233.04)" fill="#000000" fill-opacity="1">
     <path
        d="m 279.88,197.02 v 86 l 41,-0.0155 v -85.985 z"
-       fill="none"
-       id="path178" />
+
+       id="path178"  fill="#000000" fill-opacity="1"/>
     <path
        d="m 320.88,197.02 v 86 h 29 v -86 z"
-       id="path180" />
+       id="path180"  fill="#000000" fill-opacity="1"/>
   </g>
   <g
      id="mask-bottomleft"
-     transform="matrix(2,0,0,2,753,-239)">
+     transform="matrix(2,0,0,2,753,-239)" fill="#000000" fill-opacity="1">
     <path
        transform="translate(0,90)"
        d="m 441,196 c 0,6.648 5.352,12 12,12 h 17 v -12 z"
-       id="path183" />
+       id="path183"  fill="#000000" fill-opacity="1"/>
     <path
        d="m 400,286 v 79 h 70 v -67 h -17 c -6.648,0 -12,-5.352 -12,-12 z"
-       fill="none"
-       id="path185" />
+
+       id="path185"  fill="#000000" fill-opacity="1"/>
   </g>
   <use
      id="mask-topright"
      transform="matrix(-1,0,0,1,3676,0)"
      width="100%"
      height="100%"
-     xlink:href="#mask-topleft" />
+     xlink:href="#mask-topleft"  fill="#000000" fill-opacity="1"/>
   <use
      id="mask-bottomright"
      transform="matrix(-1,0,0,1,3676,0)"
      width="100%"
      height="100%"
-     xlink:href="#mask-bottomleft" />
+     xlink:href="#mask-bottomleft"  fill="#000000" fill-opacity="1"/>
   <use
      id="mask-right"
      transform="matrix(-1,0,0,1,3676,0)"
      width="100%"
      height="100%"
-     xlink:href="#mask-left" />
+     xlink:href="#mask-left"  fill="#000000" fill-opacity="1"/>
 </svg>

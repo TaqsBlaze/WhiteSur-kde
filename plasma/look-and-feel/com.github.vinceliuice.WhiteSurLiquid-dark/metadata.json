@@ -7,16 +7,17 @@
                 "Name": "Vince Liuice"
             }
         ],
-         "Category": "Global Themes (Plasma 6)",
+        "Category": "Global Themes (Plasma 6)",
         "ServiceTypes": [
             "Plasma/LookAndFeel"
         ],
         "EnabledByDefault": true,
-        "Description": "MacOS like theme for kde plasma with liquid/glass effect",
+        "Description": "macOS-inspired frosted glass for Plasma and Qt applications",
         "Id": "com.github.vinceliuice.WhiteSurLiquid-dark",
         "License": "GPLv3",
         "Name": "WhiteSur Liquid Dark",
-        "Website": "https://github.com/vinceliuice/WhiteSur-kde"
+        "Website": "https://github.com/vinceliuice/WhiteSur-kde",
+        "Version": "6.3.0"
     },
     "Keywords": "Desktop;Workspace;Appearance;Look and Feel;Logout;Lock;Suspend;Shutdown;Hibernate;",
     "X-KDE-fallbackPackage": "org.kde.breeze.desktop",

@@ -1,12 +1,12 @@
 [General]
 ActiveFocusedTabColor=78,78,78
-ActiveTextColor=225,225,225
+ActiveTextColor=243,245,250
 ActiveUnfocusedTabColor=120,120,120
 TitleAlignment=Center
 TitleVerticalAlignment=Center
-UseTextShadow=true
+UseTextShadow=false
 InactiveFocusedTabColor=120,120,120
-InactiveTextColor=120,120,120
+InactiveTextColor=178,189,207
 ActiveTextShadowColor=255,255,255
 InactiveTextShadowColor=255,255,255
 InactiveUnfocusedTabColor=120,120,120

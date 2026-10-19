@@ -1,16 +1,16 @@
-# Changes to make WhiteSurLiquid theme more like macOS Liquid Glass
+# WhiteSur Liquid 6.3.0
 
-## Kvantum Theme (Qt application style)
-- Increased transparency of window backgrounds, input fields, buttons, etc.
-- Increased blur radius for menus and tooltips.
-- Reduced window opacity reduction for inactive windows (set to 0, relying on color alpha).
-
-## Plasma Desktop Theme (Panels, widgets, etc.)
-- Increased transparency of view backgrounds (e.g., in list views, tooltips, window backgrounds) by adding alpha channel.
-
-## Aurorae Window Decoration
-- Made the window title bar and background more translucent by adding alpha channel to fill colors.
-
-## Notes
-- The blur effect for windows requires the KWin Blur effect to be enabled in system settings.
-- Further adjustments may be needed for specific widgets or window states.
+- Added coordinated light and dark glass panels, popovers, widget backgrounds,
+  tooltips and controls, with bright rims and hollow ambient/contact shadows.
+- Added rounded blur masks and solid/opaque fallbacks to every glass background.
+- Restored the complete light Kvantum configuration and matched both variants'
+  SVG translucency, palettes, popup blur masks and content backgrounds.
+- Updated all ten Aurorae scale variants to SVG 1.1 opacity attributes. Kept the
+  client area transparent to avoid doubling the application's glass tint.
+- Fixed Plasma IDs, dark global-theme references, missing cursor/icon references,
+  and an inherited broken SVG reference. Bumped theme versions to refresh caches.
+- Installed discoverable Kvantum theme directories. Added `--liquid` and
+  `--destdir` installation options and fixed installation with sharp/opaque
+  WhiteSur decorations alongside Liquid.
+- Added native Qt rendering checks, staged installation tests, reproducible
+  Plasma asset generation and a light/dark preview.

@@ -1,13 +1,20 @@
 [Wallpaper]
 defaultWallpaperTheme=WhiteSur-light
-defaultFileSuffix=.png
+defaultFileSuffix=.jpg
 defaultHeight=2160
 defaultWidth=3840
 
 [ContrastEffect]
-enabled=false
-contrast=0.2
-saturation=10
+enabled=true
+contrast=0.85
+intensity=1.05
+saturation=1.1
 
 [AdaptiveTransparency]
 enabled=true
+
+[BlurBehindEffect]
+enabled=true
+
+[Settings]
+FallbackTheme=default

@@ -1,11 +1,11 @@
 [kcminputrc][Mouse]
-cursorTheme=WhiteSurLiquid-cursors
+cursorTheme=WhiteSur-cursors
 
 [kdeglobals][General]
 ColorScheme=WhiteSurLiquid
 
 [kdeglobals][Icons]
-Theme=WhiteSurLiquid
+Theme=WhiteSur
 
 [kdeglobals][KDE]
 widgetStyle=kvantum
@@ -24,3 +24,6 @@ theme=__aurorae__svg__WhiteSurLiquid
 
 [plasmarc][Theme]
 name=WhiteSurLiquid
+
+[kwinrc][Plugins]
+blurEnabled=true

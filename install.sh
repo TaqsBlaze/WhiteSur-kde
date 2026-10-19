@@ -19,7 +19,7 @@ else
   WALLPAPER_DIR="$HOME/.local/share/wallpapers"
 fi
 
-SRC_DIR=$(cd $(dirname $0) && pwd)
+SRC_DIR=$(cd -- "$(dirname -- "$0")" && pwd)
 
 THEME_NAME=WhiteSur
 LATTE_DIR="$HOME/.config/latte"
@@ -35,18 +35,13 @@ Usage: $0 [OPTION]...
 
 OPTIONS:
   -n, --name NAME         Specify theme name (Default: $THEME_NAME)
-  -c, --color VARIANT     Specify color variant(s) [light|alt|dark] (Default: All variants)s)
+  -c, --color VARIANT     Specify color variant(s) [light|alt|dark] (Default: all)
   -w, --window VARIANT    Specify window variant(s) [default|opaque|sharp] (Default: round blur version)
+      --liquid           Install only the Liquid Glass variants
+      --destdir DIR      Stage installation in DIR/share and DIR/config
   -h, --help              Show help
 EOF
 }
-
-[[ ! -d "${AURORAE_DIR}" ]] && mkdir -p "${AURORAE_DIR}"
-[[ ! -d "${SCHEMES_DIR}" ]] && mkdir -p "${SCHEMES_DIR}"
-[[ ! -d "${PLASMA_DIR}" ]] && mkdir -p "${PLASMA_DIR}"
-[[ ! -d "${LOOKFEEL_DIR}" ]] && mkdir -p "${LOOKFEEL_DIR}"
-[[ ! -d "${KVANTUM_DIR}" ]] && mkdir -p "${KVANTUM_DIR}"
-[[ ! -d "${WALLPAPER_DIR}" ]] && mkdir -p "${WALLPAPER_DIR}"
 
 # cp -rf "${SRC_DIR}"/configs/Xresources "$HOME"/.Xresources
 
@@ -68,7 +63,9 @@ install() {
   fi
 
   cp -r "${SRC_DIR}/wallpaper/${name}"*                                                "${WALLPAPER_DIR}"
-  [[ -d "${LATTE_DIR}" ]] && cp -r "${SRC_DIR}/latte-dock/"*                           "${LATTE_DIR}"
+  if [[ -d "${LATTE_DIR}" ]]; then
+    cp -r "${SRC_DIR}/latte-dock/"* "${LATTE_DIR}"
+  fi
 }
 
 install_plasma() {
@@ -106,13 +103,26 @@ install_aurorae() {
   cp -r "${SRC_DIR}/aurorae/main${window}/${name}${color}${window}rc"                "${AURORAE_THEME}/${name}${color}${window}${scale}rc"
 
   sed -i "s/WhiteSur/${name}${color}${window}${scale}/g" "${AURORAE_THEME}/metadata.desktop" "${AURORAE_THEME}/metadata.json"
+  if [[ "${name}" == WhiteSurLiquid ]]; then
+    sed -i 's/"X-KDE-PluginInfo-blur": false/"X-KDE-PluginInfo-blur": true/' "${AURORAE_THEME}/metadata.json"
+  fi
 }
 
 while [[ "$#" -gt 0 ]]; do
   case "${1:-}" in
     -n|--name)
-      name="${1}"
+      [[ $# -ge 2 && "$2" != -* ]] || { echo 'ERROR: --name requires a name.' >&2; exit 1; }
+      name="${2}"
+      shift 2
+      ;;
+    --liquid)
+      liquid_only=true
       shift
+      ;;
+    --destdir)
+      [[ $# -ge 2 && -n "$2" && "$2" != -* ]] || { echo 'ERROR: --destdir requires a directory.' >&2; exit 1; }
+      destdir="${2}"
+      shift 2
       ;;
     -c|--color)
       shift
@@ -186,26 +196,55 @@ while [[ "$#" -gt 0 ]]; do
      ;;
  esac
 done
+
+# Parse options before touching the filesystem, including for --help.
+if [[ -n "${destdir:-}" ]]; then
+  AURORAE_DIR="${destdir}/share/aurorae/themes"
+  SCHEMES_DIR="${destdir}/share/color-schemes"
+  PLASMA_DIR="${destdir}/share/plasma/desktoptheme"
+  LOOKFEEL_DIR="${destdir}/share/plasma/look-and-feel"
+  KVANTUM_DIR="${destdir}/config/Kvantum"
+  WALLPAPER_DIR="${destdir}/share/wallpapers"
+  LATTE_DIR="${destdir}/config/latte"
+fi
+
+[[ -d "${SRC_DIR}/Kvantum/${name:-${THEME_NAME}}" ]] || { echo 'ERROR: Theme source not found.' >&2; exit 1; }
+
+# Propagate failed copies instead of reporting a successful partial install.
+set -e
+mkdir -p "${AURORAE_DIR}" "${SCHEMES_DIR}" "${PLASMA_DIR}" "${LOOKFEEL_DIR}" "${KVANTUM_DIR}" "${WALLPAPER_DIR}"
  echo -e "Installing '${THEME_NAME} kde templates'..."
 
-for color in "${colors[@]:-${COLOR_VARIANTS[@]}}"; do
-  install "${name:-${THEME_NAME}}" "${color}"
-done
+if [[ "${liquid_only:-false}" != true ]]; then
+  install "${name:-${THEME_NAME}}" ""
   for pcolor in "${pcolors[@]:-${PCOLOR_VARIANTS[@]}}"; do
     install_plasma "${name:-${THEME_NAME}}" "${pcolor}"
   done
+else
+  # Global themes refer to the existing WhiteSur wallpaper packages.
+  cp -r "${SRC_DIR}/wallpaper/${THEME_NAME}"* "${WALLPAPER_DIR}"
+fi
+
+# Kvantum discovers a theme through a directory matching its SVG/config name.
+# Keeping Liquid files only inside WhiteSur made them unavailable in its picker.
+for variant in WhiteSurLiquid WhiteSurLiquidDark; do
+  mkdir -p "${KVANTUM_DIR}/${variant}"
+  cp "${SRC_DIR}/Kvantum/WhiteSur/${variant}.svg" "${SRC_DIR}/Kvantum/WhiteSur/${variant}.kvconfig" "${KVANTUM_DIR}/${variant}/"
+done
+
   # Install Liquid theme plasma themes
   for pcolor in "" "-dark"; do
     install_plasma "WhiteSurLiquid" "${pcolor}"
   done
   # Install Liquid theme aurorae themes
   for color in "" "-dark"; do
-    for window in "${windows[@]:-${WINDOW_VARIANTS[0]}}"; do
-      for scale in "${scales[@]:-${SCALE_VARIANTS[@]}}"; do
-        install_aurorae "WhiteSurLiquid" "${color}" "${window}" "${scale}"
-      done
+    # Liquid has rounded decorations. Sharp/opaque source directories contain
+    # only the original WhiteSur assets; never copy nonexistent Liquid variants.
+    for scale in "${scales[@]:-${SCALE_VARIANTS[@]}}"; do
+      install_aurorae "WhiteSurLiquid" "${color}" "" "${scale}"
     done
   done
+if [[ "${liquid_only:-false}" != true ]]; then
   for color in "${colors[@]:-${COLOR_VARIANTS[@]}}"; do
     for window in "${windows[@]:-${WINDOW_VARIANTS[0]}}"; do
       for scale in "${scales[@]:-${SCALE_VARIANTS[@]}}"; do
@@ -213,4 +252,5 @@ done
       done
     done
   done
+fi
 echo -e "Install finished..."

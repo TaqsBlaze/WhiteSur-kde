@@ -1,16 +1,15 @@
 [Desktop Entry]
 Name=WhiteSur Liquid
 Name[zh_CN]=白色液体
-Comment=Brings a macOS Liquid Glass like theme to the desktop
-
+Comment=Frosted macOS-style glass, luminous rims and soft shadows
 X-KDE-PluginInfo-Author=Tanaka Chinengundu
 X-KDE-PluginInfo-Category=
 X-KDE-PluginInfo-Depends=
 X-KDE-PluginInfo-Email=vinceliuice@hotmail.com
 X-KDE-PluginInfo-EnabledByDefault=true
 X-KDE-PluginInfo-License=GPL3.0
-X-KDE-PluginInfo-Name=WhiteSur LiquidLiquidLiquid
-X-KDE-PluginInfo-Version=0.2
+X-KDE-PluginInfo-Name=WhiteSurLiquid
+X-KDE-PluginInfo-Version=6.3.0
 X-KDE-PluginInfo-Website=https://github.com/TaqsBlaze/WhiteSur-kde
 X-Plasma-API=5.0
 
@@ -21,16 +20,16 @@ defaultHeight=2160
 defaultWidth=3840
 
 [ContrastEffect]
-enabled=false
-contrast=0.3
-intensity=1.9
-saturation=1.9
+enabled=true
+contrast=0.85
+intensity=1.05
+saturation=1.1
 
 [AdaptiveTransparency]
-enabled = true
+enabled=true
 
 [Settings]
-FallbackTheme=oxygen
+FallbackTheme=default
 
 [BlurBehindEffect]
 enabled=true

@@ -1,0 +1,148 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="640" height="640" viewBox="0 0 640 640">
+  <title>WhiteSur Liquid — native Plasma glass surfaces</title>
+  <defs>
+    <linearGradient id="surface-sheen" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="16">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.12" />
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="mask-sheen" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="16">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.07" />
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
+    <radialGradient id="shadow-corner" cx="32" cy="32" r="32" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0b1220" stop-opacity="0" />
+      <stop offset="0.499" stop-color="#0b1220" stop-opacity="0" />
+      <stop offset="0.5" stop-color="#0b1220" stop-opacity="0.18" />
+      <stop offset="0.62" stop-color="#0b1220" stop-opacity="0.099" />
+      <stop offset="0.775" stop-color="#0b1220" stop-opacity="0.0324" />
+      <stop offset="1" stop-color="#0b1220" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="shadow-edge" x1="0" y1="0" x2="0" y2="16" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0b1220" stop-opacity="0" />
+      <stop offset="0.45" stop-color="#0b1220" stop-opacity="0.0324" />
+      <stop offset="0.76" stop-color="#0b1220" stop-opacity="0.099" />
+      <stop offset="1" stop-color="#0b1220" stop-opacity="0.18" />
+    </linearGradient>
+  </defs>
+  <g id="topleft" transform="translate(0 0)">
+    <path d="M 16 0 A 16 16 0 0 0 0 16 H 16 Z" fill="#f4f6fb" fill-opacity="1" />
+    <path d="M 16 0 A 16 16 0 0 0 0 16 H 16 Z" fill="url(#surface-sheen)" />
+    <path d="M 16 0 A 16 16 0 0 0 0 16 H 1 A 15 15 0 0 1 16 1 Z" fill="#ffffff" fill-opacity="0.86" />
+  </g>
+  <g id="top" transform="translate(16 0)">
+    <rect width="32" height="16" fill="#f4f6fb" fill-opacity="1" />
+    <rect width="32" height="16" fill="url(#surface-sheen)" />
+    <rect width="32" height="1" fill="#ffffff" fill-opacity="0.86" />
+  </g>
+  <g id="topright" transform="translate(48 0)">
+    <path d="M 0 0 A 16 16 0 0 1 16 16 H 0 Z" fill="#f4f6fb" fill-opacity="1" />
+    <path d="M 0 0 A 16 16 0 0 1 16 16 H 0 Z" fill="url(#surface-sheen)" />
+    <path d="M 0 0 A 16 16 0 0 1 16 16 H 15 A 15 15 0 0 0 0 1 Z" fill="#ffffff" fill-opacity="0.86" />
+  </g>
+  <g id="left" transform="translate(0 16)">
+    <rect width="16" height="32" fill="#f4f6fb" fill-opacity="1" />
+    <rect x="0" width="1" height="32" fill="#ffffff" fill-opacity="0.301" />
+  </g>
+  <g id="center" transform="translate(16 16)">
+    <rect width="32" height="32" fill="#f4f6fb" fill-opacity="1" />
+  </g>
+  <g id="right" transform="translate(48 16)">
+    <rect width="16" height="32" fill="#f4f6fb" fill-opacity="1" />
+    <rect x="15" width="1" height="32" fill="#ffffff" fill-opacity="0.301" />
+  </g>
+  <g id="bottomleft" transform="translate(0 48)">
+    <path d="M 0 0 A 16 16 0 0 0 16 16 V 0 Z" fill="#f4f6fb" fill-opacity="1" />
+    <path d="M 0 0 A 16 16 0 0 0 16 16 V 15 A 15 15 0 0 1 1 0 Z" fill="#ffffff" fill-opacity="0.301" />
+  </g>
+  <g id="bottom" transform="translate(16 48)">
+    <rect width="32" height="16" fill="#f4f6fb" fill-opacity="1" />
+    <rect y="15" width="32" height="1" fill="#0b1220" fill-opacity="0.16" />
+  </g>
+  <g id="bottomright" transform="translate(48 48)">
+    <path d="M 16 0 A 16 16 0 0 1 0 16 V 0 Z" fill="#f4f6fb" fill-opacity="1" />
+    <path d="M 16 0 A 16 16 0 0 1 0 16 V 15 A 15 15 0 0 0 15 0 Z" fill="#ffffff" fill-opacity="0.301" />
+  </g>
+  <g id="mask-topleft" transform="translate(0 0)">
+    <path d="M 16 0 A 16 16 0 0 0 0 16 H 16 Z" fill="#000000" fill-opacity="1" />
+  </g>
+  <g id="mask-top" transform="translate(16 0)">
+    <rect width="32" height="16" fill="#000000" fill-opacity="1" />
+  </g>
+  <g id="mask-topright" transform="translate(48 0)">
+    <path d="M 0 0 A 16 16 0 0 1 16 16 H 0 Z" fill="#000000" fill-opacity="1" />
+  </g>
+  <g id="mask-left" transform="translate(0 16)">
+    <rect width="16" height="32" fill="#000000" fill-opacity="1" />
+    <rect x="0" width="1" height="32" fill="#ffffff" fill-opacity="0.0" />
+  </g>
+  <g id="mask-center" transform="translate(16 16)">
+    <rect width="32" height="32" fill="#000000" fill-opacity="1" />
+  </g>
+  <g id="mask-right" transform="translate(48 16)">
+    <rect width="16" height="32" fill="#000000" fill-opacity="1" />
+    <rect x="15" width="1" height="32" fill="#ffffff" fill-opacity="0.0" />
+  </g>
+  <g id="mask-bottomleft" transform="translate(0 48)">
+    <path d="M 0 0 A 16 16 0 0 0 16 16 V 0 Z" fill="#000000" fill-opacity="1" />
+  </g>
+  <g id="mask-bottom" transform="translate(16 48)">
+    <rect width="32" height="16" fill="#000000" fill-opacity="1" />
+    <rect y="15" width="32" height="1" fill="#0b1220" fill-opacity="0" />
+  </g>
+  <g id="mask-bottomright" transform="translate(48 48)">
+    <path d="M 16 0 A 16 16 0 0 1 0 16 V 0 Z" fill="#000000" fill-opacity="1" />
+  </g>
+  <g id="shadow-topleft">
+    <rect width="32" height="32" fill="#000000" fill-opacity="0" />
+    <rect width="32" height="32" fill="url(#shadow-corner)" transform="" />
+  </g>
+  <g id="shadow-top">
+    <rect width="32" height="32" fill="#000000" fill-opacity="0" />
+    <rect width="32" height="16" fill="url(#shadow-edge)" transform="" />
+  </g>
+  <g id="shadow-topright">
+    <rect width="32" height="32" fill="#000000" fill-opacity="0" />
+    <rect width="32" height="32" fill="url(#shadow-corner)" transform="translate(32 0) scale(-1 1)" />
+  </g>
+  <g id="shadow-left">
+    <rect width="32" height="32" fill="#000000" fill-opacity="0" />
+    <rect width="32" height="16" fill="url(#shadow-edge)" transform="matrix(0 1 1 0 0 0)" />
+  </g>
+  <g id="shadow-center">
+    <rect width="32" height="32" fill="#000000" fill-opacity="0" />
+  </g>
+  <g id="shadow-right">
+    <rect width="32" height="32" fill="#000000" fill-opacity="0" />
+    <rect width="32" height="16" fill="url(#shadow-edge)" transform="matrix(0 1 -1 0 32 0)" />
+  </g>
+  <g id="shadow-bottomleft">
+    <rect width="32" height="32" fill="#000000" fill-opacity="0" />
+    <rect width="32" height="32" fill="url(#shadow-corner)" transform="translate(0 32) scale(1 -1)" />
+  </g>
+  <g id="shadow-bottom">
+    <rect width="32" height="32" fill="#000000" fill-opacity="0" />
+    <rect width="32" height="16" fill="url(#shadow-edge)" transform="translate(0 32) scale(1 -1)" />
+  </g>
+  <g id="shadow-bottomright">
+    <rect width="32" height="32" fill="#000000" fill-opacity="0" />
+    <rect width="32" height="32" fill="url(#shadow-corner)" transform="translate(32 32) scale(-1 -1)" />
+  </g>
+  <rect id="shadow-hint-top-margin" x="600" y="600" width="16" height="16" fill="#ff00ff" />
+  <rect id="shadow-hint-top-inset" x="600" y="600" width="16" height="16" fill="#ff00ff" />
+  <rect id="shadow-hint-bottom-margin" x="600" y="600" width="16" height="16" fill="#ff00ff" />
+  <rect id="shadow-hint-bottom-inset" x="600" y="600" width="16" height="16" fill="#ff00ff" />
+  <rect id="shadow-hint-left-margin" x="600" y="600" width="16" height="16" fill="#ff00ff" />
+  <rect id="shadow-hint-left-inset" x="600" y="600" width="16" height="16" fill="#ff00ff" />
+  <rect id="shadow-hint-right-margin" x="600" y="600" width="16" height="16" fill="#ff00ff" />
+  <rect id="shadow-hint-right-inset" x="600" y="600" width="16" height="16" fill="#ff00ff" />
+  <rect id="hint-top-margin" x="600" y="600" width="12" height="12" fill="#ff00ff" />
+  <rect id="hint-top-inset" x="600" y="600" width="1" height="1" fill="#ff00ff" />
+  <rect id="hint-bottom-margin" x="600" y="600" width="12" height="12" fill="#ff00ff" />
+  <rect id="hint-bottom-inset" x="600" y="600" width="1" height="1" fill="#ff00ff" />
+  <rect id="hint-left-margin" x="600" y="600" width="12" height="12" fill="#ff00ff" />
+  <rect id="hint-left-inset" x="600" y="600" width="1" height="1" fill="#ff00ff" />
+  <rect id="hint-right-margin" x="600" y="600" width="12" height="12" fill="#ff00ff" />
+  <rect id="hint-right-inset" x="600" y="600" width="1" height="1" fill="#ff00ff" />
+  <rect id="hint-stretch-borders" x="600" y="600" width="1" height="1" fill="#ff00ff" />
+</svg>
